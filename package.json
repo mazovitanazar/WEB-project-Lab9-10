@@ -1,0 +1,36 @@
+{
+  "name": "lab9-10",
+  "version": "1.0.0",
+  "description": "Railway station monolith app with React and MongoDB",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev:server\" \"npm run dev:client:wait\"",
+    "dev:client:wait": "wait-on -t 30000 http://127.0.0.1:5001/api/health && npm run dev:client",
+    "dev:server": "nodemon server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "keywords": [
+    "monolith",
+    "react",
+    "express",
+    "mongoose",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14",
+    "wait-on": "^8.0.3"
+  }
+}

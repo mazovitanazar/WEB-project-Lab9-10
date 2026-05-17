@@ -1,0 +1,27 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.route {
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+  box-sizing: border-box;
+  width: 3.75rem;
+  height: 3.75rem;
+  padding: 0;
+  background: #e2e8f0;
+  border-radius: 50%;
+  margin-top: 0;
+  font-size: 0.8125rem;
+  text-align: center;
+}

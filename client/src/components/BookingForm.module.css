@@ -1,0 +1,37 @@
+.form {
+  margin-top: 16px;
+  max-width: 460px;
+}
+
+.label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.field:focus-visible {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+}
+
+.error {
+  color: #b91c1c;
+  display: block;
+  margin-top: 4px;
+  font-size: 0.875rem;
+}

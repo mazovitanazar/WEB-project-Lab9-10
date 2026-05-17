@@ -1,0 +1,12 @@
+.section {
+  margin-top: 24px;
+}
+
+.list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.item {
+  margin-bottom: 6px;
+}

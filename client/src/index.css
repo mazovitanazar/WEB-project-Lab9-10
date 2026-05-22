@@ -1,3 +1,32 @@
+:root {
+  color-scheme: dark;
+
+  --bg-page: #0f172a;
+  --bg-surface: #1e293b;
+  --bg-surface-hover: #334155;
+  --bg-input: #1e293b;
+  --bg-badge: #334155;
+
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+  --text-link: #60a5fa;
+  --text-link-hover: #93c5fd;
+
+  --border: #334155;
+  --border-input: #475569;
+  --border-accent: #3b82f6;
+  --border-accent-light: #60a5fa;
+
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-subtle: #1e3a5f;
+  --accent-focus-ring: rgba(59, 130, 246, 0.35);
+  --focus-outline: #60a5fa;
+
+  --error: #f87171;
+  --btn-text: #fff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,6 +34,33 @@
 body {
   margin: 0;
   font-family: Inter, Arial, sans-serif;
-  color: #0f172a;
-  background: #f8fafc;
+  color: var(--text-primary);
+  background: var(--bg-page);
+}
+
+input::placeholder {
+  color: var(--text-muted);
+}
+
+/* react-toastify dark theme */
+.Toastify__toast-container {
+  --toastify-color-light: var(--bg-surface);
+  --toastify-color-dark: var(--bg-surface);
+  --toastify-text-color-light: var(--text-primary);
+  --toastify-text-color-dark: var(--text-primary);
+}
+
+.Toastify__toast {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.Toastify__close-button {
+  color: var(--text-muted);
+}
+
+.Toastify__progress-bar {
+  background: var(--accent);
 }

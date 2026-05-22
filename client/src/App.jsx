@@ -11,7 +11,7 @@ function App() {
         <Route path="/booking/:trainId" element={<Booking />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-      <ToastContainer position="top-right" autoClose={2500} />
+      <ToastContainer position="top-right" autoClose={2500} theme="dark" />
     </>
   )
 }

@@ -2,18 +2,18 @@
   width: 100%;
   max-width: 420px;
   padding: 10px 14px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--border-input);
   border-radius: 8px;
   margin: 8px 0 18px;
   font: inherit;
   color: inherit;
-  background: #fff;
+  background: var(--bg-input);
   transition:
     border-color 0.18s ease,
     box-shadow 0.18s ease;
 }
 
 .search:focus-visible {
-  border-color: #2563eb;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+  border-color: var(--border-accent);
+  box-shadow: 0 0 0 3px var(--accent-focus-ring);
 }

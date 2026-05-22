@@ -19,7 +19,7 @@
   width: 3.75rem;
   height: 3.75rem;
   padding: 0;
-  background: #e2e8f0;
+  background: var(--bg-badge);
   border-radius: 50%;
   margin-top: 0;
   font-size: 0.8125rem;

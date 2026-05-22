@@ -11,17 +11,17 @@
 }
 
 .card {
-  background: #fff;
+  background: var(--bg-surface);
   border-radius: 12px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--border);
   padding: 16px;
 }
 
 .btn {
   margin-top: 10px;
   display: inline-block;
-  background: #2563eb;
-  color: #fff;
+  background: var(--accent);
+  color: var(--btn-text);
   text-decoration: none;
   border: none;
   border-radius: 8px;
@@ -35,11 +35,11 @@
 }
 
 .btn:hover {
-  background: #1d4ed8;
+  background: var(--accent-hover);
 }
 
 .btn:focus-visible {
-  outline: 3px solid #93c5fd;
+  outline: 3px solid var(--focus-outline);
   outline-offset: 2px;
 }
 
@@ -53,28 +53,28 @@
 }
 
 .error {
-  color: #b91c1c;
+  color: var(--error);
   display: block;
 }
 
 .empty {
-  color: #64748b;
+  color: var(--text-muted);
 }
 
 .backLink {
   text-decoration: none;
-  color: #1e40af;
+  color: var(--text-link);
   font-weight: 600;
   border-radius: 6px;
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 
 .backLink:hover {
-  color: #1d4ed8;
+  color: var(--text-link-hover);
 }
 
 .backLink:focus-visible {
-  outline: 3px solid #93c5fd;
+  outline: 3px solid var(--focus-outline);
   outline-offset: 2px;
 }
 

@@ -5,13 +5,7 @@
   "main": "server/index.js",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k \"npm run dev:server\" \"npm run dev:client:wait\"",
-    "dev:client:wait": "wait-on -t 30000 http://127.0.0.1:5001/api/health && npm run dev:client",
-    "dev:server": "nodemon server/index.js",
-    "dev:client": "npm --prefix client run dev",
-    "build": "npm --prefix client run build",
-    "start": "node server/index.js",
-    "seed": "node server/seed.js"
+    "dev": "concurrently -k \"npm run dev:server\" \"npm run dev:client:wait\""
   },
   "keywords": [
     "monolith",
